@@ -1,21 +1,25 @@
-# 📓 ArnabX DevLog — Automated Engineering Journal
+<div align="center">
 
-Auto-synced daily log of open-source pushes, releases, and repository milestones for **@arnabdas789**.
+# ⚡ Arnabx Devlog
+### Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions
 
-⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
+<p>
+  <a href="https://arnabdas789.github.io/arnabx-devlog/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
+</p>
 
-🔗 **Live Timeline:** `https://arnabdas789.github.io/arnabx-devlog/`
+</div>
 
-### 🕒 Latest Activity (2026-12-27 07:24 UTC)
-| Date | Event | Repository |
-| :--- | :--- | :--- |
-| `2026-12-26` | **Push** | [arnabdas789/arnabdas789.github.io](https://github.com/arnabdas789/arnabdas789.github.io) |
-| `2026-12-26` | **Push** | [arnabdas789/nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center) |
-| `2026-12-26` | **Push** | [arnabdas789/qr-code-generator](https://github.com/arnabdas789/qr-code-generator) |
-| `2026-12-26` | **Push** | [arnabdas789/digital-clock](https://github.com/arnabdas789/digital-clock) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-cron-studio](https://github.com/arnabdas789/arnabx-cron-studio) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-qr-forge](https://github.com/arnabdas789/arnabx-qr-forge) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-yaml-json](https://github.com/arnabdas789/arnabx-yaml-json) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-ip-subnet](https://github.com/arnabdas789/arnabx-ip-subnet) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-base-conv](https://github.com/arnabdas789/arnabx-base-conv) |
-| `2026-12-27` | **Release** | [arnabdas789/arnabx-uuid-lab](https://github.com/arnabdas789/arnabx-uuid-lab) |
+---
+
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnabx-devlog/](https://arnabdas789.github.io/arnabx-devlog/)
+- **Source Code:** [https://github.com/arnabdas789/arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
+
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
