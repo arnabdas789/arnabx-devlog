@@ -1,0 +1,9 @@
+{
+  "name": "ArnabX DevLog",
+  "short_name": "DevLog",
+  "description": "Automated Daily Engineering Journal & Live GitHub Timeline",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#38bdf8"
+}
