@@ -1,23 +1,21 @@
 # 📓 ArnabX DevLog — Automated Engineering Journal
 
-![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
-
 Auto-synced daily log of open-source pushes, releases, and repository milestones for **@arnabdas789**.
 
 ⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
 
 🔗 **Live Timeline:** `https://arnabdas789.github.io/arnabx-devlog/`
 
-### 🕒 Latest Activity (2026-12-27 04:20 UTC)
+### 🕒 Latest Activity (2026-12-27 05:07 UTC)
 | Date | Event | Repository |
 | :--- | :--- | :--- |
-| `2026-12-26` | **Push** | [arnabdas789/nexus-dev-command-center](https://github.comarnabdas789/nexus-dev-command-center) |
-| `2026-12-26` | **Push** | [arnabdas789/nexus-dev-command-center](https://github.comarnabdas789/nexus-dev-command-center) |
-| `2026-12-26` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-26` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-25` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-25` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-26` | **Push** | [arnabdas789/arnabx-nexus](https://github.comarnabdas789/arnabx-nexus) |
-| `2026-12-26` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-26` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
-| `2026-12-25` | **Push** | [arnabdas789/arnabdas789](https://github.comarnabdas789/arnabdas789) |
+| `2026-12-26` | **Push** | [arnabdas789/weather-app](https://github.com/arnabdas789/weather-app) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-math-engine](https://github.com/arnabdas789/arnabx-math-engine) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-color-studio](https://github.com/arnabdas789/arnabx-color-studio) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-perf-lab](https://github.com/arnabdas789/arnabx-perf-lab) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-git-graph](https://github.com/arnabdas789/arnabx-git-graph) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-parser-lab](https://github.com/arnabdas789/arnabx-parser-lab) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-arch-lab](https://github.com/arnabdas789/arnabx-arch-lab) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-docs](https://github.com/arnabdas789/arnabx-docs) |
+| `2026-12-27` | **Release** | [arnabdas789/arnabx-sentinel](https://github.com/arnabdas789/arnabx-sentinel) |
