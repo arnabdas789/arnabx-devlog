@@ -1,25 +1,21 @@
-<div align="center">
+# 📓 ArnabX DevLog — Automated Engineering Journal
 
-# ⚡ Arnabx Devlog
-### Automated Daily Engineering Journal & Live GitHub Activity Timeline powered by Python & GitHub Actions
+Auto-synced daily log of open-source pushes, releases, and repository milestones for **@arnabdas789**.
 
-<p>
-  <a href="https://arnabdas789.github.io/arnabx-devlog/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
-  <img src="https://img.shields.io/badge/Tech-HTML-0ea5e9?style=for-the-badge" />
-</p>
+⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
 
-</div>
+🔗 **Live Timeline:** `https://arnabdas789.github.io/arnabx-devlog/`
 
----
-
-### 🚀 Quick Links
-- **Live Web App:** [https://arnabdas789.github.io/arnabx-devlog/](https://arnabdas789.github.io/arnabx-devlog/)
-- **Source Code:** [https://github.com/arnabdas789/arnabx-devlog](https://github.com/arnabdas789/arnabx-devlog)
-- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
-
----
-
-<div align="center">
-  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
-</div>
+### 🕒 Latest Activity (2026-12-27 22:00 UTC)
+| Date | Event | Repository |
+| :--- | :--- | :--- |
+| `2026-12-26` | **Push** | [arnabdas789/calculator](https://github.com/arnabdas789/calculator) |
+| `2026-12-26` | **Push** | [arnabdas789/age-calculator](https://github.com/arnabdas789/age-calculator) |
+| `2026-12-26` | **Push** | [arnabdas789/quote-generator](https://github.com/arnabdas789/quote-generator) |
+| `2026-12-26` | **Push** | [arnabdas789/pomodoro-timer](https://github.com/arnabdas789/pomodoro-timer) |
+| `2026-12-26` | **Push** | [arnabdas789/password-generator](https://github.com/arnabdas789/password-generator) |
+| `2026-12-26` | **Push** | [arnabdas789/nexus-dev-command-center](https://github.com/arnabdas789/nexus-dev-command-center) |
+| `2026-12-27` | **Create** | [arnabdas789/reporelief](https://github.com/arnabdas789/reporelief) |
+| `2026-12-27` | **Push** | [arnabdas789/arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli) |
+| `2026-12-27` | **Push** | [arnabdas789/arnabx-sentinel](https://github.com/arnabdas789/arnabx-sentinel) |
+| `2026-12-27` | **Push** | [arnabdas789/arnabx-ecosystem-hub](https://github.com/arnabdas789/arnabx-ecosystem-hub) |
