@@ -1,0 +1,20 @@
+name: Daily DevLog Sync
+on:
+  schedule:
+    - cron: '0 18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 sync_log.py
+      - run: |
+          git config user.name "ArnabX DevLog Bot"
+          git config user.email "bot@github.com"
+          git add README.md log.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(devlog): daily activity sync" && git push)
