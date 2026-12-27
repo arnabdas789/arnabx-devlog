@@ -1,5 +1,7 @@
 # 📓 ArnabX DevLog — Automated Engineering Journal
 
+![Release](https://shields.io) ![License](https://shields.io) ![CI](https://shields.io)
+
 Auto-synced daily log of open-source pushes, releases, and repository milestones for **@arnabdas789**.
 
 ⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
