@@ -19,14 +19,14 @@ for e in events:
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 json.dump({"updated": now, "entries": entries[:10]}, open("log.json", "w"), indent=2)
 
-rows = "\n".join(f"| `{x['date']}` | **{x['action']}** | [{x['repo']}](https://github.com{x['repo']}) |" for x in entries[:10])
+rows = "\n".join(f"| `{x['date']}` | **{x['action']}** | [{x['repo']}](https://github.com/{x['repo']}) |" for x in entries[:10])
 md = f"""# 📓 ArnabX DevLog — Automated Engineering Journal
 
 Auto-synced daily log of open-source pushes, releases, and repository milestones for **@{user}**.
 
 ⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
 
-🔗 **Live Timeline:** `https://github.io`
+🔗 **Live Timeline:** `https://arnabdas789.github.io/arnabx-devlog/`
 
 ### 🕒 Latest Activity ({now})
 | Date | Event | Repository |

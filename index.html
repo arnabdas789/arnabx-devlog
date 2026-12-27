@@ -18,7 +18,7 @@
   <script>
     fetch('log.json').then(r=>r.json()).then(d=>{
       upd.textContent = 'Auto-synced via GitHub Actions · ' + d.updated;
-      feed.innerHTML = d.entries.map(x=>`<div class="item"><span>${x.date} · ${x.action}</span><br><a href="https://github.com{x.repo}" target="_blank">${x.repo} ↗</a></div>`).join('');
+      feed.innerHTML = d.entries.map(x=>`<div class="item"><span>${x.date} · ${x.action}</span><br><a href="https://github.com/{x.repo}" target="_blank">${x.repo} ↗</a></div>`).join('');
     });
   </script>
 </body>

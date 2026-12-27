@@ -4,7 +4,7 @@ Auto-synced daily log of open-source pushes, releases, and repository milestones
 
 ⭐ **Follow & Star this repo to track my daily coding journey!** ⭐
 
-🔗 **Live Timeline:** `https://github.io`
+🔗 **Live Timeline:** `https://arnabdas789.github.io/arnabx-devlog/`
 
 ### 🕒 Latest Activity (2026-12-27 04:20 UTC)
 | Date | Event | Repository |
